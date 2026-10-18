@@ -218,32 +218,7 @@ public class UDPClient {
 
                         double ackRate = ackCount * 100.0 / probeCount;
 
-                        System.out.println("\n========== DIAGNOSTIC REPORT ==========");
-                        System.out.println("Probes sent  : " + probeCount);
-                        System.out.println("ACKs received: " + ackCount);
-                        System.out.println("ACK timeouts : " + timeoutCount);
-                        System.out.printf("ACK rate     : %.1f%%%n", ackRate);
-
-                        if (ackCount > 0) {
-                            double min = Double.MAX_VALUE;
-                            double max = 0;
-                            double sum = 0;
-
-                            for(double rtt : diagnoRtts){
-                                min = Math.min(min, rtt);
-                                max = Math.max(max, rtt);
-
-                                sum += rtt;
-                            }
-
-                            System.out.printf("Min RTT      : %.3f ms%n", min);
-                            System.out.printf("Average RTT  : %.3f ms%n", sum / ackCount);
-                            System.out.printf("Max RTT      : %.3f ms%n", max);
-                        }
-                        else{
-                            System.out.println("No acknowledged probes; RTT unavailable.");
-                        }
-                        System.out.println("=======================================");
+                        diagnose(diagnoRtts, probeCount, ackCount, timeoutCount, ackRate);
                         continue;
                     }
 
@@ -279,5 +254,36 @@ public class UDPClient {
         } catch (Exception e) {
             e.printStackTrace();
         }
+    }
+
+    private static void diagnose(List<Double> diagnoRtts, 
+        final int probeCount, int ackCount, int timeoutCount,
+        double ackRate) {
+        System.out.println("\n========== DIAGNOSTIC REPORT ==========");
+        System.out.println("Probes sent  : " + probeCount);
+        System.out.println("ACKs received: " + ackCount);
+        System.out.println("ACK timeouts : " + timeoutCount);
+        System.out.printf("ACK rate     : %.1f%%%n", ackRate);
+
+        if (ackCount > 0) {
+            double min = Double.MAX_VALUE;
+            double max = 0;
+            double sum = 0;
+
+            for(double rtt : diagnoRtts){
+                min = Math.min(min, rtt);
+                max = Math.max(max, rtt);
+
+                sum += rtt;
+            }
+
+            System.out.printf("Min RTT      : %.3f ms%n", min);
+            System.out.printf("Average RTT  : %.3f ms%n", sum / ackCount);
+            System.out.printf("Max RTT      : %.3f ms%n", max);
+        }
+        else{
+            System.out.println("No acknowledged probes; RTT unavailable.");
+        }
+        System.out.println("=======================================");
     }
 }
