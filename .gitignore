@@ -1,0 +1,5 @@
+output/
+*.code-workspace
+.vscode/
+*.deb
+*.jar
