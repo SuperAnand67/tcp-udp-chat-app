@@ -223,4 +223,16 @@ This project demonstrates:
 
 ## 📄 License
 
-No license has been specified yet. Add a license file if you intend to distribute or allow others to reuse the project.
+This project is licensed under the **MIT License**.
+
+See [`LICENSE`](LICENSE) for the full license text.
+
+---
+
+## 👨‍💻 Author
+
+**Anand P**
+
+Computer Science Engineering Student • Java Developer • Linux Enthusiast
+
+GitHub: [@SuperAnand67](https://github.com/SuperAnand67)
