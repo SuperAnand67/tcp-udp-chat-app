@@ -45,7 +45,7 @@ public class TCPServer {
                             continue;
                         }
 
-                        if (msg.equalsIgnoreCase("exit")) break;
+                        if (msg.equals("/exit")) break;
 
                         messagesReceived.incrementAndGet();
                         bytesReceived.addAndGet(
@@ -66,7 +66,7 @@ public class TCPServer {
                 //System.out.print("Enter msg : ");
                 String msg = userIn.readLine();
 
-                if ( msg == null || msg.equals("exit")) 
+                if ( msg == null || msg.equals("/exit")) 
                     break;
 
                 if (msg.equals("/stats")) {

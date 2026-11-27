@@ -43,7 +43,7 @@ public class TCPClient {
         try(Socket socket = new Socket(HOST,PORT)) {
 
             System.out.println("Connected !");
-            System.out.println("Type \"exit\" to Exit !");
+            System.out.println("Type \"/exit\" to Exit !");
             System.out.println("Type /stats for statistics !");
             System.out.println("Type /diagnose for diagnostics !");
             System.out.println("Start Chatting !");
@@ -72,7 +72,7 @@ public class TCPClient {
                                 continue;
                             }
 
-                            if(msg.equals("exit"))
+                            if(msg.equals("/exit"))
                                 break;
 
                             messagesReceived.incrementAndGet();
@@ -170,7 +170,7 @@ public class TCPClient {
 
                 output.println(msg);
 
-                if(msg.equals("exit"))
+                if(msg.equals("/exit"))
                     break;  
 
                 messagesSent++;

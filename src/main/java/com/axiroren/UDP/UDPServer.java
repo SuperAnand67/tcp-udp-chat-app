@@ -65,7 +65,7 @@ public class UDPServer {
 
                         String msg = recievedMsg.substring(end + 1).trim();
 
-                        if (msg.equalsIgnoreCase("exit"))
+                        if (msg.equals("/exit"))
                             break;
 
                         clientAddr = recievePacket.getAddress();
@@ -119,7 +119,7 @@ public class UDPServer {
                     continue;
                 }
 
-                if (sendMsg.equalsIgnoreCase("exit"))
+                if (sendMsg.equals("/exit"))
                     break;
 
                 java.util.regex.Matcher matcher = java.util.regex.Pattern
