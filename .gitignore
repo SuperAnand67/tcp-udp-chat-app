@@ -1,5 +1,9 @@
 output/
+target/
 *.code-workspace
 .vscode/
 *.deb
 *.jar
+
+.DS_Store
+Thumbs.db
