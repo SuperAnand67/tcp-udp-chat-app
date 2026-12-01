@@ -1,4 +1,4 @@
-package com.axiroren.TCP;
+package com.axiroren.network;
 
 import java.net.*;
 import java.io.*;

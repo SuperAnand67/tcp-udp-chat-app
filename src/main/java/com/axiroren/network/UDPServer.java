@@ -1,4 +1,4 @@
-package com.axiroren.UDP;
+package com.axiroren.network;
 
 import java.net.DatagramPacket;
 import java.net.DatagramSocket;

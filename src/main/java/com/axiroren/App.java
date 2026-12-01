@@ -3,8 +3,7 @@ package com.axiroren;
 import java.io.IOException;
 import java.util.Scanner;
 
-import com.axiroren.TCP.*;
-import com.axiroren.UDP.*;
+import com.axiroren.network.*;
 
 public class App {
 
