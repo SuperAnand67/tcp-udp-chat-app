@@ -10,7 +10,7 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="StartController">
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.axiroren.controller.StartController">
    <top>
       <VBox alignment="TOP_CENTER" prefHeight="119.0" prefWidth="600.0" BorderPane.alignment="CENTER">
          <children>
@@ -46,7 +46,7 @@
                         <Font name="System Bold" size="15.0" />
                      </font>
                   </Label>
-                  <RadioButton mnemonicParsing="false" prefHeight="31.0" prefWidth="307.0" text="TCP   (Transmission Control Protocol)">
+                  <RadioButton mnemonicParsing="false" prefHeight="31.0" prefWidth="307.0" text="TCP   (Transmission Control Protocol)" userData="TCP">
                      <font>
                         <Font name="System Bold" size="15.0" />
                      </font>
@@ -59,7 +59,7 @@
                         <Insets />
                      </VBox.margin>
                   </Label>
-                  <RadioButton mnemonicParsing="false" prefHeight="31.0" prefWidth="297.0" text="UDP   (User Datagram Protocol)" toggleGroup="$NetGroup">
+                  <RadioButton mnemonicParsing="false" prefHeight="31.0" prefWidth="297.0" text="UDP   (User Datagram Protocol)" toggleGroup="$NetGroup" userData="UDP">
                      <font>
                         <Font name="System Bold" size="15.0" />
                      </font>

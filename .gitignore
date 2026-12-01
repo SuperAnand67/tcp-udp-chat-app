@@ -4,6 +4,7 @@ target/
 .vscode/
 *.deb
 *.jar
+*.class
 
 .DS_Store
 Thumbs.db
