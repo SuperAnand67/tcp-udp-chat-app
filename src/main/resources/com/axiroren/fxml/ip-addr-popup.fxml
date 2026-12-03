@@ -22,8 +22,8 @@
       </TextField>
       <HBox alignment="CENTER" prefHeight="69.0" prefWidth="307.0" spacing="30.0">
          <children>
-            <Button mnemonicParsing="false" onAction="#handleIpConfirm" prefHeight="26.0" prefWidth="72.0" text="Confim" />
-            <Button cancelButton="true" mnemonicParsing="false" prefHeight="23.0" prefWidth="72.0" text="Cancel" />
+            <Button fx:id="confimButton" mnemonicParsing="false" onAction="#handleIpConfirm" prefHeight="26.0" prefWidth="72.0" text="Confim" />
+            <Button fx:id="cancelButton" cancelButton="true" mnemonicParsing="false" onAction="#handleCancel" prefHeight="23.0" prefWidth="72.0" text="Cancel" />
          </children>
       </HBox>
    </children>

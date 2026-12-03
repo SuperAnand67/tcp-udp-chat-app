@@ -25,7 +25,7 @@ public class ScreenLoader {
         return loader;
     }
 
-    public static void showPopup(String fxml, String title) throws IOException {
+    public static FXMLLoader showPopup(String fxml, String title) throws IOException {
 
         URL location = ScreenLoader.class.getResource("/com/axiroren/fxml/" + fxml);
 
@@ -44,7 +44,9 @@ public class ScreenLoader {
 
         popup.initModality(Modality.APPLICATION_MODAL);
 
-        popup.showAndWait();
+        popup.show();
+
+        return loader;
     }
 
 }

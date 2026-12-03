@@ -9,6 +9,11 @@ public class ConnectionConfig {
     public ConnectionConfig(String mode, String ipAddr, String protocol){
         this.ipAddr = ipAddr;
         this.protocol = protocol;
+        this.mode = mode;
+    }
+
+    public ConnectionConfig(){
+        System.out.println("Initialized !");
     }
 
     public String getProtocol() {
@@ -25,6 +30,10 @@ public class ConnectionConfig {
 
     public void setIpAddr(String ipAddr) {
         this.ipAddr = ipAddr;
+    }
+
+    public void setMode(String mode) {
+        this.mode = mode;
     }
 
 }
